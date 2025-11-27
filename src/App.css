@@ -1,0 +1,258 @@
+/* ===== FULL SCREEN RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html, body {
+  width: 100vw;
+  height: 100vh;
+  overflow-x: hidden;
+  background: #000;
+}
+
+/* 🔥 ROOT FULL SCREEN FIX */
+#root {
+  width: 100vw !important;
+  min-height: 100vh !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  max-width: 100% !important;
+  overflow-x: hidden !important;
+}
+
+/* ===== HEADER ===== */
+.header {
+  width: 100%;
+  height: 70px;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  color: #fff;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  gap: 30px;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  opacity: 0.7;
+}
+
+.ctaButton {
+  background: #ffd700;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ===== HERO ===== */
+.hero {
+  width: 100vw;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #5f2c82, #49a09d);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 70px;
+}
+
+.heroContent {
+  max-width: 800px;
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+}
+
+.heroContent h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.heroContent p {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.heroContent button {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  background: #ffd700;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ===== MAIN SECTION ===== */
+.main {
+  width: 100vw;
+  background: #f5f6fa;
+  padding: 80px 20px;
+}
+
+/* QR CARD */
+.card {
+  max-width: 500px;
+  margin: auto;
+  background: #fff;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0,0,0,.2);
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.card h2 {
+  margin-bottom: 20px;
+}
+
+.card input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.controls select {
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.qrBox {
+  background: #eee;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.card button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #5f2c82;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ===== FEATURES ===== */
+#features {
+  padding: 80px 0;
+}
+
+#features h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.featureCard {
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  text-align: center;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(0,0,0,.1);
+}
+
+/* ===== WHY US ===== */
+#why {
+  padding: 80px 0;
+  background: #e0f7e9;
+}
+
+#why h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.whyGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.whyCard {
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  text-align: center;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(0,0,0,.1);
+}
+
+/* ===== FAQ ===== */
+#faq {
+  padding: 80px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+#faq h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.faqCard {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.1);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  width: 100vw;
+  background: linear-gradient(135deg, #111, #333);
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+}
